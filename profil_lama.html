@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | NEXORA MATHVERSE</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Dancing+Script:wght@400;600;700&family=Great+Vibes&family=Nunito:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: 'Nunito', sans-serif;
+            background: linear-gradient(
+                135deg,
+                #dff3ff,
+                #eee6ff,
+                #fceafa
+            );
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 15px;
+        }
+
+        .profile-card {
+            width: 100%;
+            max-width: 550px;
+            background: rgba(255, 255, 255, 0.94);
+            padding: 45px 30px;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 0 12px 35px rgba(130, 151, 200, 0.20);
+            border: 1px solid white;
+        }
+
+        .welcome-text {
+            font-family: 'Dancing Script', cursive;
+            font-size: 30px;
+            color: #a18acb;
+            margin-bottom: 20px;
+        }
+
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #dceaff;
+            box-shadow: 0 5px 18px #d6dff5;
+            margin-bottom: 22px;
+        }
+
+        /* NAMA PROFIL */
+        .profile-name {
+            font-family: 'Great Vibes', cursive;
+            font-size: 42px;
+            font-weight: 400;
+            color: #9476b8;
+            margin-bottom: 12px;
+        }
+
+        /* NAMA WEBSITE */
+        .website-name {
+            font-family: 'Nunito', sans-serif;
+            font-size: 23px;
+            font-weight: 700;
+            color: #8b83c9;
+            letter-spacing: 1.5px;
+            margin-bottom: 12px;
+        }
+
+        /* FOUNDER & CREATOR - DIPERTAHANKAN */
+        .role {
+            font-family: 'Dancing Script', cursive;
+            font-size: 25px;
+            color: #ad86bd;
+            margin-bottom: 22px;
+        }
+
+        /* DESKRIPSI */
+        .description {
+            font-family: 'Nunito', sans-serif;
+            font-size: 15px;
+            font-weight: 500;
+            line-height: 1.9;
+            color: #69738e;
+            margin-bottom: 28px;
+        }
+
+        /* TOMBOL TEGAK BERSAMBUNG */
+        .enter-button {
+            display: block;
+            width: 100%;
+            padding: 17px 15px;
+            border-radius: 18px;
+
+            background: linear-gradient(
+                100deg,
+                #91b8ed,
+                #b5a5e9
+            );
+
+            color: white;
+            text-decoration: none;
+
+            font-family: 'Allura', cursive;
+            font-size: 30px;
+            font-weight: 400;
+
+            box-shadow: 0 6px 16px rgba(145, 167, 220, 0.30);
+            transition: 0.3s;
+        }
+
+        .enter-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 9px 20px rgba(145, 167, 220, 0.40);
+        }
+
+        footer {
+            margin-top: 30px;
+            font-family: 'Nunito', sans-serif;
+            font-size: 12px;
+            color: #a1a9bf;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 480px) {
+            .profile-card {
+                padding: 35px 22px;
+            }
+
+            .profile-name {
+                font-size: 36px;
+            }
+
+            .website-name {
+                font-size: 20px;
+            }
+
+            .enter-button {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile-card">
+
+        <div class="welcome-text">
+            Welcome to My World
+        </div>
+
+        <img
+            src="assets/images/profil.jpg"
+            alt="Foto Profil"
+            class="profile-photo"
+        >
+
+        <h1 class="profile-name">
+            Siska Makhdalena Zendrato
+        </h1>
+
+        <div class="website-name">
+            NEXORA MATHVERSE
+        </div>
+
+        <div class="role">
+            Founder & Creator
+        </div>
+
+        <p class="description">
+            Hallo! Selamat datang di halaman profil saya.
+            Saya adalah mahasiswa Teknologi Informasi di Universitas Nias.
+
+            NEXORA MATHVERSE merupakan ruang belajar matematika yang saya kembangkan untuk menjelajahi dan memahami dunia matematika.
+            
+        </p>
+
+        <a href="beranda.html" class="enter-button">
+            Explore My Mathematical Universe
+        </a>
+
+        <footer>
+            © 2026 NEXORA MATHVERSE
+            <br>
+            Explore · Learn · Discover
+        </footer>
+
+    </div>
+
+</body>
+</html>
